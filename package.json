@@ -6,11 +6,10 @@
   "author": "David Portal",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/stargazingdave/audio-web.git",
-    "directory": "ui"
+    "url": "git+https://github.com/stargazingdave/audio-ui-kit.git"
   },
-  "homepage": "https://github.com/stargazingdave/audio-web/tree/main/ui#readme",
-  "bugs": "https://github.com/stargazingdave/audio-web/issues",
+  "homepage": "https://github.com/stargazingdave/audio-ui-kit#readme",
+  "bugs": "https://github.com/stargazingdave/audio-ui-kit/issues",
   "keywords": ["react", "audio", "knob", "equalizer", "visualization", "web-audio"],
   "publishConfig": {
     "access": "public",
